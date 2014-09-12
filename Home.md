@@ -38,3 +38,5 @@ Edite o arquivo /etc/hosts (no Windows esse arquivo fica em C:\WINDOWS\system32\
 Reinicie o Apache:
 
     # /etc/init.d/apache2 restart
+
+Acesse o endereço  http://ieducar.local. Se tudo estiver correto, a tela inicial irá aparecer.
