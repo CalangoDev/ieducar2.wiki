@@ -13,6 +13,8 @@
 
 ### Virtual Host
 
+Necessário para o uso do Zend Framework e você poderá acessar através por exemplo de http://ieducar e  http://ieducar.local ou a critério da sua escolha, você também pode colocar na pasta raiz do apache exemplo: /var/www caso assim deseje. Crie um arquivo chamado ieducar.local no diretório /etc/apache2/sites-available/ com o seguinte conteúdo:
+
     <VirtualHost *:80>
         DocumentRoot "/vagrant/ieducar2/www/public"
         ServerName ieducar.local
@@ -28,3 +30,11 @@
 	    Allow from all
        </Directory>
     </VirtualHost>
+
+Edite o arquivo /etc/hosts (no Windows esse arquivo fica em C:\WINDOWS\system32\drivers\etc\hosts) e adicione a seguinte linha:
+
+    127.0.0.1      ieducar.local
+
+Reinicie o Apache:
+
+    # /etc/init.d/apache2 restart
