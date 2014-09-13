@@ -103,7 +103,24 @@ Crie a base de dados no Postgres que vai usar no exemplo criamos com o nome de i
 * portal
 * pmidrh
 * urbano 
+* cep
 
 Exemplo de comando para criar o schema no postgres:
 
     CREATE SCHEMA cadastro;
+
+### Usando o Doctrine para criar as tabelas e popular a base de dados
+
+Digite o seguinte comando:
+
+    # ./vendor/bin/doctrine-module orm:validate-schema
+    [Mapping]  OK - The mapping files are correct.
+    [Database] FAIL - The database schema is not in sync with the current mapping file.
+
+Verificamos que o Mapping das entidades está correta e o banco de dados não esta sycronizado, para sincronizar utilizaremos o seguinte comando:
+
+    # ./vendor/bin/doctrine-module orm:schema-tool:create
+    ATTENTION: This operation should not be executed in a production environment.
+
+    Creating database schema...
+    Database schema created successfully!
