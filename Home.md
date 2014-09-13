@@ -32,6 +32,7 @@ Necessário para o uso do Zend Framework e você poderá acessar através por ex
     </VirtualHost>
 
 Ative o VHost
+
     # a2ensite ieducar.local
 
 Edite o arquivo /etc/hosts (no Windows esse arquivo fica em C:\WINDOWS\system32\drivers\etc\hosts) e adicione a seguinte linha:
