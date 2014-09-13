@@ -135,3 +135,5 @@ Agora configure permissões de escrita para a seguinte pasta:
 
     # chmod -R 777 data/DoctrineORMModule/Proxy/
 
+Agora teste acessando pelo o navegador o endereço http://ieducar.local
+
