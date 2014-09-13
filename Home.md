@@ -72,26 +72,6 @@ Altere o arquivo de configuração global.php localizado em:
         ),
     ),
 
-    Caso use o MySQL:
-
-    'doctrine' => array(
-                'connection' => array(
-                        'orm_default' => array(
-                                'driverClass' => 'Doctrine\DBAL\Driver\PDOMySql\Driver',
-                                'params' => array(
-                                        'host' => 'localhost',
-                                        'port' => '3306',
-                                        'user' => 'root',
-                                        'password' => '',
-                                        'dbname' => 'ieducar',
-                                        'charset' => 'UTF8'
-                                )
-                        )
-                )
-        )
-
-      A alteração consiste em mudar o driverClass de acordo com o SGDB escolhido e 
-    os parâmetros de acesso ao banco como host, port, user, password, dbname...
-
    
+Ainda não testei a portabilidade em outros SGDB's, para inicio do projeto a homologação e testes está sendo feito no Postgres na sua versão mais recente.
 
