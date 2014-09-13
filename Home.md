@@ -43,4 +43,8 @@ Reinicie o Apache:
 
     # /etc/init.d/apache2 restart
 
+Se tiver no Ubuntu:
+
+    # sudo service apache2 reload
+
 Acesse o endereço  http://ieducar.local. Se tudo estiver correto, a tela inicial irá aparecer.
