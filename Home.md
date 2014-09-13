@@ -130,3 +130,8 @@ Pronto estrutura do banco foi criada, agora vamos utilizar o data-fixture do doc
    # ./vendor/bin/doctrine-module data-fixture:import
 
 Essa etapa pode demorar um pouco, então aproveite para tomar um bom café :D 
+
+Agora configure permissões de escrita para a seguinte pasta:
+
+    # chmod -R 777 data/DoctrineORMModule/Proxy/
+
