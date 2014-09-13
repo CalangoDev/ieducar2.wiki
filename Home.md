@@ -136,3 +136,32 @@ Agora configure permissões de escrita para a seguinte pasta:
     # chmod -R 777 data/DoctrineORMModule/Proxy/
 
 Agora teste acessando pelo o navegador o endereço http://ieducar.local e digite as credenciais de acesso usuário: admin senha: admin
+
+### Testes
+
+Configure o arquivo de configuração de testes:
+
+    # nano config/test.config.php
+
+    <?php
+/**
+ * I-Educar v2
+ *
+ * Arquivo de configuração de testes
+ */
+
+return array(
+        'doctrine' => array(
+        'connection' => array(
+            'orm_default' => array(
+                'params' => array(
+                    'host' => 'localhost',
+                    'port' => '5433',
+                    'user' => 'postgres',
+                    'password' => 'postgres',
+                    'dbname' => 'ieducar_test'
+                ),
+            ),
+        ),
+    ),
+);
