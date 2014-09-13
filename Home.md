@@ -143,14 +143,7 @@ Configure o arquivo de configuração de testes:
 
     # nano config/test.config.php
 
-    <?php
-/**
- * I-Educar v2
- *
- * Arquivo de configuração de testes
- */
-
-return array(
+     return array(
         'doctrine' => array(
         'connection' => array(
             'orm_default' => array(
