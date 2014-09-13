@@ -149,12 +149,12 @@ Configure o arquivo de configuração de testes:
             'orm_default' => array(
                 'params' => array(
                     'host' => 'localhost',
-                    'port' => '5433',
+                    'port' => '5432',
                     'user' => 'postgres',
                     'password' => 'postgres',
                     'dbname' => 'ieducar_test'
                 ),
             ),
+            ),
         ),
-    ),
-);
+    );
