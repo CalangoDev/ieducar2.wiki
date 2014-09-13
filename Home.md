@@ -91,7 +91,7 @@ Altere o arquivo de configuração global.php localizado em:
         )
 
       A alteração consiste em mudar o driverClass de acordo com o SGDB escolhido e 
-os parâmetros de acesso ao banco como host, port, user, password, dbname...
+    os parâmetros de acesso ao banco como host, port, user, password, dbname...
 
    
 
