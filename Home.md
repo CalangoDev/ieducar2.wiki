@@ -158,3 +158,9 @@ Configure o arquivo de configuração de testes:
             ),
         ),
     );
+
+Note que utilizamos acima outra base de dados chamada ieducar_test, é preciso criar nelas os schemas que nem foi feito no banco de dados da aplicação. Você pode fazer um teste utilizando o comando:
+
+    #  ./vendor/bin/phpunit -c module/Drh/tests/phpunit.xml
+
+    Verifique se o testes são concluídos com sucesso.
