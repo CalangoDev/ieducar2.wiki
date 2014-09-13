@@ -72,6 +72,27 @@ Altere o arquivo de configuração global.php localizado em:
         ),
     ),
 
+Você pode criar também um arquivo de configuração local só para as configurações de conexões como:
+
+    # nano config/autoload/doctrine.local.php
+
+    <?php
+    return array(
+        'doctrine' => array(
+        'connection' => array(
+            'orm_default' => array(
+                'params' => array(
+                    //'driver' => 'pdo_pgsql',
+                    //'host' => '10.0.2.2',
+                    'host' => 'localhost',
+                    'port' => '5433',
+                    'user' => 'postgres',
+                    'password' => 'postgres',
+                    'dbname' => 'ieducar'
+                ),
+            ),
+        ),
+       ),
+    );
    
 Ainda não testei a portabilidade em outros SGDB's, para inicio do projeto a homologação e testes está sendo feito no Postgres na sua versão mais recente.
-
