@@ -83,7 +83,7 @@ Você pode criar também um arquivo de configuração local só para as configur
             'orm_default' => array(
                 'params' => array(                    
                     'host' => 'localhost',
-                    'port' => '5433',
+                    'port' => '5432',
                     'user' => 'postgres',
                     'password' => 'postgres',
                     'dbname' => 'ieducar'
@@ -94,3 +94,16 @@ Você pode criar também um arquivo de configuração local só para as configur
     );
    
 Ainda não testei a portabilidade em outros SGDB's, para inicio do projeto a homologação e testes está sendo feito no Postgres na sua versão mais recente.
+
+Crie a base de dados no Postgres que vai usar no exemplo criamos com o nome de ieducar, é preciso criar os seguintes schemas
+
+* cadastro
+* historico
+* acesso
+* portal
+* pmidrh
+* urbano 
+
+Exemplo de comando para criar o schema no postgres:
+
+    CREATE SCHEMA cadastro;
