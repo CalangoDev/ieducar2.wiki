@@ -31,7 +31,7 @@ Necessário para o uso do Zend Framework e você poderá acessar através por ex
        </Directory>
     </VirtualHost>
 
-Ative o VHost
+Ative o VHost:
 
     # a2ensite ieducar.local
 
