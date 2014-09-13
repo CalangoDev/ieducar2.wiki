@@ -162,5 +162,16 @@ Configure o arquivo de configuração de testes:
 Note que utilizamos acima outra base de dados chamada ieducar_test, é preciso criar nelas os schemas que nem foi feito no banco de dados da aplicação. Você pode fazer um teste utilizando o comando:
 
     #  ./vendor/bin/phpunit -c module/Drh/tests/phpunit.xml
+    PHPUnit 4.2.5 by Sebastian Bergmann.
+    Configuration read from /Users/eduardojunior/projetos/ieducar/module/Drh/tests/phpunit.xml
+    ...............
 
-    Verifique se o testes são concluídos com sucesso.
+    Time: 4.76 minutes, Memory: 73.75Mb
+
+    OK (15 tests, 60 assertions)
+
+    Generating code coverage report in Clover XML format ... done
+
+    Generating code coverage report in HTML format ... done
+
+Como vimos acima meu teste foi realizado com sucesso. Se aparecer algo diferente disso é possível que esteja faltando algo na configuração do acesso ao banco.
