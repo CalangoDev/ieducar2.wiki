@@ -81,9 +81,7 @@ Você pode criar também um arquivo de configuração local só para as configur
         'doctrine' => array(
         'connection' => array(
             'orm_default' => array(
-                'params' => array(
-                    //'driver' => 'pdo_pgsql',
-                    //'host' => '10.0.2.2',
+                'params' => array(                    
                     'host' => 'localhost',
                     'port' => '5433',
                     'user' => 'postgres',
