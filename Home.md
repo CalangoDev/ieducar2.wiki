@@ -127,7 +127,7 @@ Verificamos que o Mapping das entidades está correta e o banco de dados não es
 
 Pronto estrutura do banco foi criada, agora vamos utilizar o data-fixture do doctrine para popular a base de dados com os dados necessários para o funcionamento básico do sistema
 
-   # ./vendor/bin/doctrine-module data-fixture:import
+    # ./vendor/bin/doctrine-module data-fixture:import
 
 Essa etapa pode demorar um pouco, então aproveite para tomar um bom café :D 
 
