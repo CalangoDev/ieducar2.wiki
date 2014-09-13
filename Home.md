@@ -16,13 +16,13 @@
 Necessário para o uso do Zend Framework e você poderá acessar através por exemplo de http://ieducar e  http://ieducar.local ou a critério da sua escolha, você também pode colocar na pasta raiz do apache exemplo: /var/www caso assim deseje. Crie um arquivo chamado ieducar.local no diretório /etc/apache2/sites-available/ com o seguinte conteúdo:
 
     <VirtualHost *:80>
-        DocumentRoot "/vagrant/ieducar2/www/public"
+        DocumentRoot "/vagrant/ieducar2/public"
         ServerName ieducar.local
         ServerAlias ieducar.local
         SetEnv APPLICATION_ENV "production"
         ErrorLog "/var/log/apache2/ieducar.local-error.log"
         CustomLog "/var/log/apache2/ieducar.local-custom.log" common
-       <Directory "/vagrant/ieducar2/www/public">
+       <Directory "/vagrant/ieducar2/public">
             Options Includes FollowSymLinks
 	    DirectoryIndex index.php
 	    AllowOverride All
