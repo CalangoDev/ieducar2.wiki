@@ -95,19 +95,7 @@ Você pode criar também um arquivo de configuração local só para as configur
    
 Ainda não testei a portabilidade em outros SGDB's, para inicio do projeto a homologação e testes está sendo feito no Postgres na sua versão mais recente.
 
-Crie a base de dados no Postgres que vai usar no exemplo criamos com o nome de ieducar, é preciso criar os seguintes schemas
-
-* cadastro
-* historico
-* acesso
-* portal
-* pmidrh
-* urbano 
-* cep
-
-Exemplo de comando para criar o schema no postgres:
-
-    CREATE SCHEMA cadastro;
+Crie a base de dados no Postgres que vai usar no exemplo criamos com o nome de ieducar
 
 ### Usando o Doctrine para criar as tabelas e popular a base de dados
 
@@ -159,7 +147,7 @@ Configure o arquivo de configuração de testes:
         ),
     );
 
-Note que utilizamos acima outra base de dados chamada ieducar_test, é preciso criar nelas os schemas que nem foi feito no banco de dados da aplicação. Você pode fazer um teste utilizando o comando:
+Note que utilizamos acima outra base de dados chamada ieducar_test. Você pode fazer um teste utilizando o comando:
 
     #  ./vendor/bin/phpunit -c module/Drh/tests/phpunit.xml
     PHPUnit 4.2.5 by Sebastian Bergmann.
