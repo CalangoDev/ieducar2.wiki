@@ -7,7 +7,7 @@
 ### Usando Composer
 
     cd my/project/dir
-    git clone https://github.com/goldblade/ieducar2.git
+    git clone https://github.com/CalangoDev/ieducar2.git
     cd ieducar2
     php composer.phar install
 
