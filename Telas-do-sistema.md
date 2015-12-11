@@ -14,4 +14,4 @@
 
 # Cadastro de Funcionários
 
-![](http://i66.tinypic.com/2nsmk60.jpg)
+![](http://oi66.tinypic.com/2nsmk60.jpg)
