@@ -15,3 +15,9 @@
 # Cadastro de Funcionários
 
 ![](http://oi66.tinypic.com/2nsmk60.jpg)
+
+# Cadastro de Instituições
+
+![](http://oi65.tinypic.com/6ro661.jpg)
+
+![](http://oi65.tinypic.com/yf87d.jpg)
